@@ -1,0 +1,5 @@
+# filepath: c:\Project\DSS_ROS2\.gitignore
+# ROS2 빌드 및 로그 폴더 무시
+dss_ros2_ws/build/
+dss_ros2_ws/log/
+dss_ros2_ws/install/
